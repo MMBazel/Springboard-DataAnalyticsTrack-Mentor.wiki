@@ -30,18 +30,18 @@
 
 ## Additional Resources Used:
 
-### * Tutorials:
+### Tutorials:
 > 1. [DataCamp: Customer Analytics & A/B Testing in Python](https://www.datacamp.com/courses/customer-analytics-ab-testing-in-python) - DONE
 
 
-### * Classes:
+### Classes:
 > 1. [Coursera: Understanding and Visualizing Data with Python]()
 
 
-### * Texts
+### Texts
 > 1. [Statistics for Dummies]()
 
-### * Web Classes:
+### Web Classes:
 > 1. [Intro to Political Science Research Methods](https://www.mattblackwell.org/teaching/gov50/)
 
 
