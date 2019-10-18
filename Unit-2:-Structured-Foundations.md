@@ -9,20 +9,19 @@
 
 
 ### Outcomes:
-* 
+
 
 
 ## Goal:
-* 
+
 
 
 ***
 
 ## Deliverables:
-*
-*
-* 
-* 
+
+
+
 
 
 
