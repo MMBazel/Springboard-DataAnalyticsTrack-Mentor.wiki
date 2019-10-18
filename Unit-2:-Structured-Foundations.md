@@ -3,7 +3,7 @@
 ## Overview
 
 
-
+***
 
 ## Unit Plan : 
 
@@ -11,12 +11,12 @@
 ### Outcomes:
 * 
 
+
 ## Goal:
 * 
+
+
 ***
-
-
-
 
 ## Deliverables:
 *
@@ -29,11 +29,8 @@
 ***
 
 
+## Additional Resources Used:
 
-
-***
-
-## Resources Used:
 ### * Tutorials:
 > 1. [DataCamp: Customer Analytics & A/B Testing in Python](https://www.datacamp.com/courses/customer-analytics-ab-testing-in-python) - DONE
 
@@ -52,10 +49,6 @@
 ### Interesting Reads:
 * Statistical Writing, Presentation & Communication
 > * [STATISTICAL WRITING](https://stats.idre.ucla.edu/other/mult-pkg/seminars/statistical-writing/)
-
-
-
-***
 
 
 
