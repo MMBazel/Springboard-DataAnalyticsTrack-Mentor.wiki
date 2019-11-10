@@ -27,7 +27,13 @@ Mikiko
 
 # Study Units
 
-For a comprehensve list of the projects and corresponding skills needed, please see the list below.
+For a comprehensive list of the projects and corresponding skills needed, please see the list below.
+
+
+## Unit 1: What does a data analyst do?
+Topics Covered:
+* [Article: What Does a Data Analyst Do?](https://www.careerexplorer.com/careers/data-analyst/)
+This article from CareerExplorer discusses the various skills and concepts data analysts need to know to be successful (psst — you'll be learning all of these skills in this course!) 
 
 ## Unit 2: Structured Foundations
 Topics covered:
