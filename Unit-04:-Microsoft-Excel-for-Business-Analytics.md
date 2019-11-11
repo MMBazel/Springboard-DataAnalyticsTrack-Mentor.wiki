@@ -544,7 +544,7 @@ This brief optional video goes over the steps you'll need to follow to create ar
 3Link: An In-depth Look at Array Formulas
 Open link  
  Students typically spend 20 - 30 Minutes 
-
+[https://www.excel-easy.com/functions/array-formulas.html](https://www.excel-easy.com/functions/array-formulas.html)
 
 
 
@@ -555,7 +555,7 @@ Check out this resource, which takes an in-depth look at arrays in Excel. The cr
 
 4Video: Heirarchical Data  OPTIONAL 
  Students typically spend 15 - 30 Minutes 
-
+[https://www.youtube.com/watch?v=adetUT8C-3Q](https://www.youtube.com/watch?v=adetUT8C-3Q)
 
 
 
