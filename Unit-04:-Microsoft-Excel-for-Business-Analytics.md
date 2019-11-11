@@ -563,4 +563,27 @@ This optional Microsoft resource offers up great information about pivot chart o
 
  
 
+***
+
+ ## 4.8 - Wrap Up
+1Link: Interview Questions: Microsoft Excel for Business Analytics
+Open link  
+ Students typically spend 15 - 30 Minutes 
+[https://docs.google.com/document/d/1orxpWWnE8ldRFSdaSYXdWxia6pZ2RF5yHa2qDKMoRMI/edit](https://docs.google.com/document/d/1orxpWWnE8ldRFSdaSYXdWxia6pZ2RF5yHa2qDKMoRMI/edit)
+
+
+
+The questions listed in this document are similar to questions you may be asked when interviewing for a data analyst role. We’ve included interview questions at the end of most units to help you prepare for future interviews.
+
+
+2Community Engagement: Thinking Critically
+Part of committing to success is being an active learner. We generally do our best work when we take the time to think critically and understand other perspectives and viewpoints.
+
+So far, you’ve read through the building blocks of structured thinking and business analytics. Go to the #questions-answers channel and pose a question about what you have learned thus far. Then, share your opinions about someone else’s question.
+
  
+
+3Recap
+Fantastic work — you've completed the Excel unit which means that you now have a lot of useful tools in your data analyst toolbox! 
+
+In the next unit, you'll dive into the world of financial analysis and apply what you learn to a series of case study assignments. Let's get to it!
